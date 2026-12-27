@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: radial-gradient(circle at top left, #260b16, #08090e 45%, #101b30);
+    color: #f5f5f7;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 2px solid #dc143c;
+    background: #101015;
+}
+
+header h1 {
+    font-size: clamp(28px, 5vw, 48px);
+    margin: 0;
+    color: #ffffff;
+    text-shadow: 0 0 18px #dc143c;
+}
+
+header p {
+    color: #82b4ff;
+    letter-spacing: 2px;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1150px;
+    margin: 40px auto;
+    padding: 0 20px;
+    align-items: start;
+}
+
+.panel {
+    background: #14141d;
+    border: 1px solid #343442;
+    border-top: 3px solid #dc143c;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 0 22px rgba(40, 123, 255, 0.15);
+}
+
+h2 {
+    color: #ff4266;
+    margin-top: 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #343442;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    color: #c7d9ff;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #38384b;
+    border-radius: 9px;
+    background: #0b0c13;
+    color: white;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #287bff;
+    box-shadow: 0 0 10px rgba(40, 123, 255, 0.4);
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(110deg, #dc143c, #a50d35);
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    box-shadow: 0 0 15px rgba(220, 20, 60, 0.6);
+    transform: translateY(-2px);
+}
+
+#chatBox {
+    height: 330px;
+    overflow-y: auto;
+    background: #0b0c13;
+    border: 1px solid #283d64;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+#chatBox p {
+    padding: 10px 14px;
+    background: #172b4d;
+    border-left: 3px solid #287bff;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+.chat-input {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.chat-input input {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+}
+
+#calculateBtn {
+    width: 100%;
+    margin-top: 20px;
+}
+
+#result:not(:empty) {
+    margin-top: 20px;
+    padding: 18px;
+    border: 1px solid #287bff;
+    border-radius: 12px;
+    background: #101e36;
+    color: #dce9ff;
+}
+
+@media (max-width: 750px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
